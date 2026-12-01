@@ -1,5 +1,8 @@
 # FNP_Excel_Project
 
+<img width="674" height="314" alt="fnp" src="https://github.com/user-attachments/assets/0d0b92ec-933b-489a-824a-e791695ae42f" />
+
+
 🚀 Project Overview:
 This project presents an interactive Sales Analysis Dashboard built using Microsoft Excel to analyze business performance, uncover trends, and generate actionable insights.  The dashboard transforms raw data into meaningful visualizations, enabling better decision-making across sales, marketing, and operations.
 
